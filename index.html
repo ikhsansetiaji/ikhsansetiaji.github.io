@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ikhsan Setiaji | Database &amp; Informatics Student</title>
+  <meta name="description" content="Portfolio of Ikhsan Setiaji, an informatics student focused on databases, open for internship opportunities.">
+  <meta name="theme-color" content="#121212">
+  <meta property="og:title" content="Ikhsan Setiaji | Database &amp; Informatics Student">
+  <meta property="og:description" content="Portfolio of Ikhsan Setiaji, an informatics student focused on databases, open for internship opportunities.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ikhsansetiaji.github.io/">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23121212'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='700' font-size='28' text-anchor='middle' fill='%23eaff3b'%3EIS%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="nav" id="top">
+    <a class="nav__logo" href="#top">Ikhsan Setiaji</a>
+
+    <nav class="nav__links" id="navLinks" aria-label="Main">
+      <span class="nav__title">Quick Links</span>
+      <div>
+        <a href="#top">Home</a>
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="#services">Skills</a>
+        <a href="#certificates">Certificates</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+
+    <div class="nav__status">
+      <span class="dot" aria-hidden="true"></span>
+      <div>
+        <strong>Open for internship</strong>
+        <span>Database + informatics student</span>
+      </div>
+    </div>
+
+    <button class="nav__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="smoke" aria-hidden="true">
+        <i></i><i></i><i></i>
+      </div>
+
+      <h1 class="hero__title" id="heroTitle">Building</h1>
+      <p class="hero__sub">Solid Data Systems.</p>
+
+      <ul class="chips" aria-label="Focus areas">
+        <li style="--r:-8deg">SQL</li>
+        <li style="--r:6deg">Database Design</li>
+        <li style="--r:-4deg">ER Diagram</li>
+        <li style="--r:9deg">Normalization</li>
+        <li style="--r:-10deg">Data Modeling</li>
+        <li style="--r:5deg">Query Optimization</li>
+      </ul>
+
+      <div class="hero__card" data-reveal>
+        <div class="avatar" aria-hidden="true">IS</div>
+        <p>I help turn messy data into clean, reliable structure.</p>
+        <a class="btn" href="#contact">Let&rsquo;s Talk <span class="btn__ico"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 10 10 2M4 2h6v6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section work" id="work" aria-labelledby="workTitle">
+      <div class="section__head" data-reveal>
+        <span class="label">Featured Work</span>
+        <h2 id="workTitle" class="display">Projects</h2>
+        <p class="section__note">A few things I&rsquo;ve built and I&rsquo;m proud of.</p>
+      </div>
+
+      <div class="work__grid">
+        <article class="card card--a" data-reveal>
+          <a class="card__link" href="https://songreq.app" target="_blank" rel="noopener">
+            <div class="thumb thumb--song">
+              <img src="assets/songreq.jpg" alt="Screenshot of the Song Request website" loading="lazy" onerror="this.remove()">
+              <div class="thumb__ph" aria-hidden="true">
+                <span class="eq"><b></b><b></b><b></b><b></b><b></b></span>
+                <strong>Song Request</strong>
+                <small>songreq.app</small>
+              </div>
+            </div>
+            <div class="card__meta">
+              <h3>Song Request</h3>
+              <p>A web app for caf&eacute;s: scan the table QR, pick a track from Spotify, and join a regular or priority queue.</p>
+              <span class="tags">Web App, Queue System</span>
+            </div>
+          </a>
+        </article>
+
+        <article class="card card--b is-soon" data-reveal>
+          <div class="thumb thumb--soon"><div class="thumb__ph"><strong>Coming soon</strong></div></div>
+          <div class="card__meta">
+            <h3>Next project</h3>
+            <p>Something new is in progress.</p>
+            <span class="tags">Database</span>
+          </div>
+        </article>
+
+        <article class="card card--c is-soon" data-reveal>
+          <div class="thumb thumb--soon thumb--wide"><div class="thumb__ph"><strong>Coming soon</strong></div></div>
+          <div class="card__meta">
+            <h3>Next project</h3>
+            <p>More work will be added here as I build it.</p>
+            <span class="tags">Web, Database</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section about" id="about" aria-labelledby="aboutTitle">
+      <span class="label" data-reveal>Who I Am &amp; What I Do</span>
+      <h2 class="lead" id="aboutTitle" data-reveal>Blending structure, logic and curiosity to build data that people can trust.</h2>
+
+      <div class="about__grid">
+        <div class="portrait" data-reveal>
+          <img src="assets/photo.jpg" alt="Portrait of Ikhsan Setiaji" loading="lazy" onerror="this.remove()">
+          <span class="portrait__ph" aria-hidden="true">IS</span>
+          <div class="portrait__badge">
+            <span class="dot" aria-hidden="true"></span>
+            <span>Open for internship<br><small>Database + informatics</small></span>
+            <a class="btn btn--sm" href="#contact">Let&rsquo;s Talk</a>
+          </div>
+        </div>
+
+        <div class="about__text" data-reveal>
+          <!-- TODO: replace with your own bio -->
+          <p>I&rsquo;m an informatics student with a strong interest in databases: designing clean schemas, writing efficient queries and keeping data organized and reliable. I enjoy turning an idea into something that really runs, like my Song Request web app.</p>
+          <p>I&rsquo;m currently looking for an internship where I can learn from real-world systems and contribute from day one.</p>
+
+          <div class="stats">
+            <div class="stat">
+              <span class="stat__k">Core focus</span>
+              <strong class="stat__v">DB</strong>
+              <span class="stat__d">Database design &amp; SQL</span>
+            </div>
+            <div class="stat">
+              <span class="stat__k">Shipped</span>
+              <strong class="stat__v">1+</strong>
+              <span class="stat__d">Live web project</span>
+            </div>
+            <div class="stat stat--tags">
+              <span class="pill">Database design</span>
+              <span class="pill">SQL</span>
+              <span class="pill">Data modeling</span>
+              <span class="pill">Web development</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHAT I DO / SKILLS -->
+    <section class="section services" id="services" aria-labelledby="svcTitle">
+      <span class="label" data-reveal>Skills</span>
+      <h2 class="lead" id="svcTitle" data-reveal>Helping teams and projects keep their data clean and meaningful.</h2>
+
+      <div class="services__grid">
+        <aside class="svc-preview" id="svcPreview" aria-live="polite" data-reveal>
+          <strong id="svcPreviewTitle">Database Design</strong>
+          <p id="svcPreviewText">Planning tables, relationships and constraints so data stays consistent as a project grows.</p>
+        </aside>
+
+        <!-- TODO: edit these categories to match your real skills -->
+        <ul class="svc-list">
+          <li class="svc" data-reveal data-title="Database Design" data-text="Planning tables, relationships and constraints so data stays consistent as a project grows.">
+            <h3>Database Design</h3>
+            <p><span>ER Diagram</span><span>Normalization</span><span>Schema</span></p>
+          </li>
+          <li class="svc" data-reveal data-title="Querying" data-text="Writing readable SQL to get exactly the data needed, and making slow queries faster.">
+            <h3>Querying</h3>
+            <p><span>SQL</span><span>Joins</span><span>Optimization</span></p>
+          </li>
+          <li class="svc" data-reveal data-title="Data Management" data-text="Keeping data accurate and safe: integrity rules, backups and tidy migrations.">
+            <h3>Data Management</h3>
+            <p><span>Integrity</span><span>Backup</span><span>Migration</span></p>
+          </li>
+          <li class="svc" data-reveal data-title="Web Apps" data-text="Connecting a database to a working website, from the interface to deployment.">
+            <h3>Web Apps</h3>
+            <p><span>Frontend</span><span>Integration</span><span>Deployment</span></p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- CERTIFICATES -->
+    <section class="section certs" id="certificates" aria-labelledby="certTitle">
+      <div class="section__head" data-reveal>
+        <span class="label">Learning</span>
+        <h2 id="certTitle" class="display display--md">Certificates</h2>
+        <p class="section__note">Full list of certificates and experience on LinkedIn.</p>
+      </div>
+
+      <!-- TODO: replace the placeholder certificates below with real ones from LinkedIn -->
+      <ul class="certs__row">
+        <li class="cert" data-reveal>
+          <span class="cert__no">01</span>
+          <h3>Certificate title</h3>
+          <p>Issuer &middot; Year</p>
+        </li>
+        <li class="cert" data-reveal>
+          <span class="cert__no">02</span>
+          <h3>Certificate title</h3>
+          <p>Issuer &middot; Year</p>
+        </li>
+        <li class="cert" data-reveal>
+          <span class="cert__no">03</span>
+          <h3>Certificate title</h3>
+          <p>Issuer &middot; Year</p>
+        </li>
+        <li class="cert" data-reveal>
+          <span class="cert__no">04</span>
+          <h3>Certificate title</h3>
+          <p>Issuer &middot; Year</p>
+        </li>
+      </ul>
+
+      <p class="certs__cta" data-reveal>
+        <a class="btn" href="https://www.linkedin.com/in/ahmadikhsansetiaji/" target="_blank" rel="noopener">See all on LinkedIn <span class="btn__ico"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 10 10 2M4 2h6v6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+      </p>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact" id="contact" aria-labelledby="contactTitle">
+      <div class="contact__grid">
+        <div class="contact__intro" data-reveal>
+          <h2 class="display" id="contactTitle">Let&rsquo;s talk.</h2>
+          <p>Looking for an intern who loves databases? Reach out and let&rsquo;s talk.</p>
+          <div class="person">
+            <div class="avatar" aria-hidden="true">IS</div>
+            <div>
+              <strong>Ikhsan Setiaji</strong>
+              <span>Open for internship</span>
+            </div>
+          </div>
+        </div>
+
+        <form class="form" id="contactForm" data-reveal>
+          <label>Full name*
+            <input type="text" name="name" autocomplete="name" required>
+          </label>
+          <label>Email*
+            <input type="email" name="email" autocomplete="email" required>
+          </label>
+          <label>Your message*
+            <textarea name="message" rows="3" required></textarea>
+          </label>
+          <button class="btn" type="submit">Send Message Now <span class="btn__ico"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 10 10 2M4 2h6v6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+          <p class="form__hint">This opens your email app with the message ready to send.</p>
+        </form>
+      </div>
+
+      <div class="contact__links" data-reveal>
+        <div>
+          <span class="label">Email me</span>
+          <a href="mailto:ahmadikhsansetiaji@gmail.com">ahmadikhsansetiaji@gmail.com</a>
+        </div>
+        <div>
+          <span class="label">Find me</span>
+          <a href="https://www.linkedin.com/in/ahmadikhsansetiaji/" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://github.com/ikhsansetiaji" target="_blank" rel="noopener">GitHub</a>
+        </div>
+        <div>
+          <span class="label">Resume</span>
+          <!-- Put your PDF in assets/ with exactly this file name -->
+          <a href="assets/CV-Ahmad-Ikhsan-Setiaji.pdf" download>Download CV</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer__row">
+      <nav aria-label="Footer">
+        <a href="#about">About</a>
+        <a href="#work">Work</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <small>&copy; <span id="year">2026</span> Ikhsan Setiaji</small>
+    </div>
+    <div class="footer__name" aria-hidden="true">Ikhsan Setiaji</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
